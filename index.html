@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 
 <title>NDK CONSTRUCTION | Building Your Dreams</title>
 <meta name="description" content="NDK Construction - Residential, Commercial, Civil Construction, Road Work, Interior, Exterior, Renovation and Building Design Services.">
@@ -52,12 +52,19 @@ body.dark-mode{
     box-sizing:border-box;
     font-family:'Poppins',sans-serif;
     scroll-behavior:smooth;
+    -webkit-tap-highlight-color:transparent;
+}
+
+html, body{
+    width:100%;
+    max-width:100%;
+    overflow-x:hidden;
+    touch-action:pan-y;
 }
 
 body{
     background:var(--bg);
     color:var(--text);
-    overflow-x:hidden;
     transition:background .35s, color .35s;
 }
 
@@ -204,11 +211,11 @@ body.dark-mode .nav-contact{
     cursor:pointer;
 }
 
-/* HERO */
+/* HERO (DESKTOP) */
 
 .hero{
     padding:155px 0 85px;
-    min-height:720px;
+    min-height:700px;
     background:var(--hero-grad);
     display:flex;
     align-items:center;
@@ -265,9 +272,10 @@ body.dark-mode .hero-label{
     align-items:center;
     justify-content:center;
     gap:10px;
-    padding:14px 25px;
-    border-radius:5px;
+    padding:14px 28px;
+    border-radius:6px;
     font-weight:600;
+    font-size:15px;
     transition:.3s;
 }
 
@@ -281,13 +289,8 @@ body.dark-mode .btn-primary{
     color:#0b1320;
 }
 
-.btn-outline{
-    border:2px solid var(--primary);
-    color:var(--primary);
-}
-
 .btn:hover{
-    transform:translateY(-4px);
+    transform:translateY(-3px);
     box-shadow:var(--shadow);
 }
 
@@ -773,31 +776,31 @@ footer{
 
 .floating-whatsapp{
     position:fixed;
-    bottom:25px;
-    left:22px;
-    width:58px;
-    height:58px;
+    bottom:22px;
+    left:18px;
+    width:54px;
+    height:54px;
     border-radius:50%;
     background:#25D366;
     color:white;
     display:flex;
     align-items:center;
     justify-content:center;
-    font-size:30px;
+    font-size:28px;
     z-index:999;
     box-shadow:0 5px 20px rgba(0,0,0,.25);
 }
 
 .top-btn{
     position:fixed;
-    bottom:25px;
-    right:22px;
-    width:48px;
-    height:48px;
+    bottom:22px;
+    right:18px;
+    width:44px;
+    height:44px;
     border:0;
     background:var(--gold);
     color:#0b1320;
-    font-size:20px;
+    font-size:18px;
     border-radius:7px;
     display:none;
     cursor:pointer;
@@ -808,8 +811,8 @@ footer{
 
 .reveal{
     opacity:0;
-    transform:translateY(30px);
-    transition:.7s;
+    transform:translateY(25px);
+    transition:.65s;
 }
 
 .reveal.active{
@@ -817,8 +820,9 @@ footer{
     transform:translateY(0);
 }
 
-/* RESPONSIVE */
-
+/* ===================================================
+   TABLET VIEW
+   =================================================== */
 @media(max-width:1000px){
     .container,.navbar{width:90%;}
     .hero h1{font-size:46px;}
@@ -828,56 +832,182 @@ footer{
     .process-grid{grid-template-columns:repeat(2,1fr);}
 }
 
+/* ===================================================
+   DEDICATED MOBILE VIEW (NO ZOOM-IN, CLEAN APP-LIKE)
+   =================================================== */
 @media(max-width:768px){
-    section{padding:70px 0;}
-    .navbar{height:72px;}
-    .menu-btn{display:block;}
+    .container, .navbar{
+        width:92%;
+    }
+
+    section{
+        padding:55px 0;
+    }
+
+    .navbar{
+        height:68px;
+    }
+
+    .logo{
+        font-size:21px;
+    }
+
+    .logo small{
+        font-size:7.5px;
+        letter-spacing:2.5px;
+    }
+
+    .theme-toggle{
+        width:38px;
+        height:38px;
+        font-size:16px;
+    }
+
+    .menu-btn{
+        display:block;
+        font-size:23px;
+    }
+
     nav{
         position:fixed;
-        top:72px;
+        top:68px;
         right:-100%;
-        width:270px;
-        height:calc(100vh - 72px);
+        width:260px;
+        height:calc(100vh - 68px);
         background:var(--bg);
-        box-shadow:-10px 10px 30px rgba(0,0,0,.15);
+        box-shadow:-10px 10px 30px rgba(0,0,0,.18);
         flex-direction:column;
         align-items:center;
         justify-content:center;
-        gap:28px;
-        transition:.4s;
+        gap:26px;
+        transition:.35s ease;
     }
+
     nav.active{right:0;}
-    .hero{padding:120px 0 65px;}
+
+    /* Mobile Hero Layout */
+    .hero{
+        padding:95px 0 45px;
+        min-height:auto;
+    }
+
     .hero-content{
         grid-template-columns:1fr;
-        gap:35px;
+        gap:24px;
         text-align:center;
     }
-    .hero h1{font-size:39px;}
-    .hero p{font-size:14px;}
-    .hero-buttons{justify-content:center;}
-    .hero-image{height:340px;}
-    .trust-grid{grid-template-columns:repeat(2,1fr);}
-    .trust-item:nth-child(2){border:0;}
-    .about-grid,.contact-grid{grid-template-columns:1fr;}
-    .about-image{height:320px;}
-    .about-text h2{font-size:29px;}
-    .section-heading h2{font-size:30px;}
-    .service-grid,.project-grid{grid-template-columns:1fr;}
-    .why-grid{grid-template-columns:repeat(2,1fr);}
-    .process-grid{grid-template-columns:repeat(2,1fr);}
-    .cta h2{font-size:28px;}
-    .contact-image{height:300px;}
-    .footer-grid{grid-template-columns:1fr;gap:30px;}
+
+    .hero-label{
+        font-size:11px;
+        padding:8px 14px;
+        margin-bottom:16px;
+    }
+
+    .hero h1{
+        font-size:34px;
+        line-height:1.18;
+        margin-bottom:14px;
+    }
+
+    .hero p{
+        font-size:13.5px;
+        line-height:1.75;
+        margin-bottom:20px;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+        width:100%;
+    }
+
+    .hero-buttons .btn{
+        width:100%;
+        max-width:300px;
+        padding:14px 20px;
+        font-size:15px;
+    }
+
+    .hero-image{
+        height:240px;
+        border-radius:12px;
+    }
+
+    .hero-image::after{
+        font-size:12px;
+        bottom:15px;
+        left:15px;
+        letter-spacing:2px;
+    }
+
+    /* Mobile Trust Bar */
+    .trust-bar{padding:18px 0;}
+    .trust-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:14px;
+    }
+    .trust-item{border:0;}
+    .trust-item i{font-size:20px;margin-bottom:5px;}
+    .trust-item h3{font-size:12.5px;}
+
+    /* Mobile Headings */
+    .section-heading{margin-bottom:32px;}
+    .section-heading h2{font-size:26px;}
+    .section-heading p{font-size:13px;}
+
+    /* Mobile About */
+    .about-grid, .contact-grid{
+        grid-template-columns:1fr;
+        gap:28px;
+    }
+    .about-image{height:240px;}
+    .about-text h2{font-size:24px;}
+    .about-text p{font-size:13.5px;line-height:1.8;}
+    .owner-card{padding:15px;gap:14px;}
+    .owner-card img{width:68px;height:68px;}
     .owner-card h3{font-size:17px;}
+
+    /* Mobile Services & Projects */
+    .service-grid, .project-grid{
+        grid-template-columns:1fr;
+        gap:18px;
+    }
+    .service-card{padding:24px 20px;}
+    .project-card img{height:210px;}
+
+    /* Mobile Why & Process */
+    .why-grid, .process-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:14px;
+    }
+    .why-card{padding:20px 12px;}
+    .process-card{padding:16px 10px;}
+    .process-number{width:52px;height:52px;font-size:18px;}
+
+    /* Mobile CTA & Contact */
+    .cta{padding:50px 15px;}
+    .cta h2{font-size:24px;}
+    .cta p{font-size:13.5px;}
+    .contact-image{height:230px;}
+    .contact-actions{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        gap:10px;
+    }
+    .contact-actions .btn{
+        padding:12px 10px;
+        font-size:13px;
+        width:100%;
+    }
+
+    /* Mobile Footer */
+    footer{padding:45px 0 85px;}
+    .footer-grid{grid-template-columns:1fr;gap:25px;}
 }
 
-@media(max-width:420px){
-    .hero h1{font-size:33px;}
-    .btn{width:100%;}
-    .hero-buttons{width:100%;}
-    .process-grid{grid-template-columns:1fr;}
-    .logo{font-size:22px;}
+@media(max-width:380px){
+    .hero h1{font-size:30px;}
+    .why-grid, .process-grid{grid-template-columns:1fr;}
+    .contact-actions{grid-template-columns:1fr;}
 }
 </style>
 </head>
@@ -903,7 +1033,6 @@ NDK <span>CONSTRUCTION</span>
 </nav>
 
 <div class="header-actions">
-<!-- DARK / LIGHT MODE BUTTON -->
 <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode" title="Dark / Light Mode">
 <i class="fa-solid fa-moon"></i>
 </button>
@@ -938,17 +1067,12 @@ YOUR <span>DREAMS.</span>
 
 <p>
 Welcome to NDK Construction. We provide complete construction solutions for residential and commercial buildings, civil works, road construction, interior design, renovation and more.
-
-Your vision, our commitment.
+<br>Your vision, our commitment.
 </p>
 
 <div class="hero-buttons">
 <a href="tel:+917000906064" class="btn btn-primary">
 <i class="fa-solid fa-phone"></i> Call Now
-</a>
-
-<a href="#services" class="btn btn-outline">
-Explore Services <i class="fa-solid fa-arrow-right"></i>
 </a>
 </div>
 
