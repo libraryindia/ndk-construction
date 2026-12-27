@@ -6,51 +6,52 @@
 
 <title>NDK CONSTRUCTION | Building Your Dreams</title>
 <meta name="description" content="NDK Construction - Residential, Commercial, Civil Construction, Road Work, Interior, Exterior, Renovation and Building Design Services.">
-<meta name="theme-color" content="#102b50">
+<meta name="theme-color" content="#111827">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
 <style>
 :root{
-    --primary:#102b50;
-    --secondary:#1e4775;
-    --gold:#d6a642;
-    --light:#f5f8fc;
-    --bg:#ffffff;
-    --card-bg:#ffffff;
-    --header-bg:rgba(255,255,255,.96);
-    --hero-grad:linear-gradient(110deg,#f5f8fc 0%,#ffffff 65%);
-    --text:#26364a;
-    --muted:#68778b;
-    --border:#edf0f5;
-    --shadow:0 15px 45px rgba(16,43,80,.09);
+    --bg:#F8F9FA;
+    --bg-alt:#FFFFFF;
+    --card-bg:#FFFFFF;
+    --header-bg:rgba(248,249,250,0.88);
+    --text-main:#111827;
+    --text-muted:#4B5563;
+    --accent:#E85D04;
+    --accent-hover:#C84E03;
+    --accent-soft:rgba(232,93,4,0.1);
+    --gold:#F59E0B;
+    --border:#E5E7EB;
+    --shadow-sm:0 4px 20px rgba(17,24,39,0.05);
+    --shadow-lg:0 20px 50px rgba(17,24,39,0.1);
+    --hero-glow:radial-gradient(circle at 80% 20%, rgba(232,93,4,0.12), transparent 50%);
 }
 
-/* DARK MODE VARIABLES */
 body.dark-mode{
-    --primary:#f0f4f8;
-    --secondary:#2a5885;
-    --gold:#e5b84b;
-    --light:#111c2b;
-    --bg:#0b1320;
-    --card-bg:#162235;
-    --header-bg:rgba(11,19,32,.96);
-    --hero-grad:linear-gradient(110deg,#0b1320 0%,#122036 65%);
-    --text:#e2e8f0;
-    --muted:#94a3b8;
-    --border:#1e2f47;
-    --shadow:0 15px 45px rgba(0,0,0,.45);
+    --bg:#0B0F19;
+    --bg-alt:#111827;
+    --card-bg:#161E2E;
+    --header-bg:rgba(11,15,25,0.88);
+    --text-main:#F9FAFB;
+    --text-muted:#9CA3AF;
+    --accent:#FF6B1A;
+    --accent-hover:#FF8533;
+    --accent-soft:rgba(255,107,26,0.15);
+    --gold:#FBBF24;
+    --border:#1F2937;
+    --shadow-sm:0 4px 20px rgba(0,0,0,0.3);
+    --shadow-lg:0 20px 50px rgba(0,0,0,0.5);
+    --hero-glow:radial-gradient(circle at 80% 20%, rgba(255,107,26,0.15), transparent 55%);
 }
 
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:'Poppins',sans-serif;
     scroll-behavior:smooth;
     -webkit-tap-highlight-color:transparent;
 }
@@ -59,212 +60,243 @@ html, body{
     width:100%;
     max-width:100%;
     overflow-x:hidden;
-    touch-action:pan-y;
-}
-
-body{
+    font-family:'Plus Jakarta Sans',sans-serif;
     background:var(--bg);
-    color:var(--text);
-    transition:background .35s, color .35s;
+    color:var(--text-main);
+    transition:background 0.35s ease, color 0.35s ease;
 }
 
-a{text-decoration:none;}
-
-img{
-    max-width:100%;
-    display:block;
+h1, h2, h3, h4, .logo, .footer-logo{
+    font-family:'Outfit',sans-serif;
 }
+
+a{text-decoration:none; color:inherit;}
+img{max-width:100%; display:block;}
 
 .container{
-    width:84%;
-    max-width:1250px;
-    margin:auto;
+    width:88%;
+    max-width:1260px;
+    margin:0 auto;
 }
 
 section{
     padding:95px 0;
 }
 
-.section-heading{
-    text-align:center;
-    margin-bottom:55px;
+.alt-bg{
+    background:var(--bg-alt);
+    border-top:1px solid var(--border);
+    border-bottom:1px solid var(--border);
 }
 
-.section-heading span{
-    color:var(--gold);
+/* SECTION HEADING */
+.section-heading{
+    text-align:center;
+    max-width:680px;
+    margin:0 auto 55px;
+}
+
+.section-tag{
+    display:inline-block;
+    padding:6px 16px;
+    border-radius:999px;
+    background:var(--accent-soft);
+    color:var(--accent);
+    font-size:12px;
     font-weight:700;
-    letter-spacing:3px;
-    font-size:13px;
+    letter-spacing:1.8px;
     text-transform:uppercase;
+    margin-bottom:14px;
 }
 
 .section-heading h2{
-    font-size:40px;
-    color:var(--primary);
-    margin:12px 0;
+    font-size:clamp(30px, 4vw, 44px);
     font-weight:800;
+    color:var(--text-main);
+    line-height:1.15;
+    margin-bottom:14px;
 }
 
 .section-heading p{
-    color:var(--muted);
-    line-height:1.8;
+    color:var(--text-muted);
+    font-size:16px;
+    line-height:1.7;
 }
 
 /* HEADER */
-
 header{
     position:fixed;
-    width:100%;
     top:0;
     left:0;
-    z-index:999;
+    width:100%;
+    z-index:1000;
     background:var(--header-bg);
-    backdrop-filter:blur(15px);
-    box-shadow:0 3px 25px rgba(0,0,0,.08);
-    transition:background .35s;
+    backdrop-filter:blur(16px);
+    -webkit-backdrop-filter:blur(16px);
+    border-bottom:1px solid var(--border);
+    transition:all 0.3s ease;
 }
 
 .navbar{
-    width:84%;
-    max-width:1250px;
-    margin:auto;
-    height:82px;
+    width:88%;
+    max-width:1260px;
+    margin:0 auto;
+    height:78px;
     display:flex;
     align-items:center;
     justify-content:space-between;
 }
 
 .logo{
-    font-size:27px;
+    font-size:24px;
     font-weight:800;
-    color:var(--primary);
+    letter-spacing:-0.5px;
+    color:var(--text-main);
+    line-height:1;
 }
 
-.logo span{color:var(--gold);}
+.logo span{color:var(--accent);}
 
 .logo small{
     display:block;
+    font-family:'Plus Jakarta Sans',sans-serif;
     font-size:9px;
-    letter-spacing:4px;
-    color:var(--muted);
-    margin-top:-5px;
+    font-weight:700;
+    letter-spacing:3.2px;
+    color:var(--text-muted);
+    margin-top:4px;
 }
 
 nav{
     display:flex;
     align-items:center;
-    gap:24px;
+    gap:28px;
 }
 
 nav a{
-    color:var(--primary);
-    font-size:14px;
+    font-size:14.5px;
     font-weight:600;
-    transition:.3s;
+    color:var(--text-muted);
+    transition:color 0.25s ease;
+    position:relative;
 }
 
-nav a:hover{color:var(--gold);}
-
-.nav-contact{
-    background:#102b50;
-    color:white!important;
-    padding:10px 20px;
-    border-radius:5px;
+nav a:hover, nav a.active{
+    color:var(--accent);
 }
 
-body.dark-mode .nav-contact{
-    background:var(--gold);
-    color:#0b1320!important;
+.nav-cta{
+    background:var(--accent);
+    color:#FFFFFF !important;
+    padding:10px 22px;
+    border-radius:8px;
+    font-weight:600;
+    box-shadow:0 4px 14px rgba(232,93,4,0.25);
+    transition:transform 0.25s, background 0.25s;
+}
+
+.nav-cta:hover{
+    background:var(--accent-hover);
+    transform:translateY(-2px);
 }
 
 .header-actions{
     display:flex;
     align-items:center;
-    gap:14px;
+    gap:12px;
 }
 
 .theme-toggle{
     width:42px;
     height:42px;
-    border-radius:50%;
+    border-radius:10px;
     border:1px solid var(--border);
-    background:var(--light);
-    color:var(--primary);
-    font-size:18px;
+    background:var(--card-bg);
+    color:var(--text-main);
+    font-size:17px;
     cursor:pointer;
     display:flex;
     align-items:center;
     justify-content:center;
-    transition:.3s;
+    transition:all 0.25s ease;
 }
 
 .theme-toggle:hover{
-    border-color:var(--gold);
-    color:var(--gold);
-    transform:scale(1.06);
+    border-color:var(--accent);
+    color:var(--accent);
 }
 
 .menu-btn{
     display:none;
-    font-size:25px;
-    color:var(--primary);
+    width:42px;
+    height:42px;
+    border-radius:10px;
+    border:1px solid var(--border);
+    background:var(--card-bg);
+    color:var(--text-main);
+    font-size:20px;
+    align-items:center;
+    justify-content:center;
     cursor:pointer;
 }
 
-/* HERO (DESKTOP) */
-
+/* HERO */
 .hero{
-    padding:155px 0 85px;
-    min-height:700px;
-    background:var(--hero-grad);
-    display:flex;
-    align-items:center;
+    padding:145px 0 85px;
+    background:var(--hero-glow), var(--bg);
+    position:relative;
+    overflow:hidden;
 }
 
-.hero-content{
+.hero-grid{
     display:grid;
-    grid-template-columns:1.1fr .9fr;
-    gap:65px;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:60px;
     align-items:center;
 }
 
-.hero-label{
-    display:inline-block;
-    background:#fff5df;
-    color:#a9781c;
-    padding:10px 20px;
-    border-radius:30px;
-    font-size:13px;
+.hero-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:var(--card-bg);
+    border:1px solid var(--border);
+    color:var(--accent);
+    padding:8px 18px;
+    border-radius:999px;
+    font-size:12.5px;
     font-weight:700;
-    margin-bottom:25px;
-}
-
-body.dark-mode .hero-label{
-    background:rgba(214,166,66,.15);
-    color:var(--gold);
+    letter-spacing:0.8px;
+    margin-bottom:24px;
+    box-shadow:var(--shadow-sm);
 }
 
 .hero h1{
-    color:var(--primary);
-    font-size:61px;
-    line-height:1.17;
+    font-size:clamp(40px, 5.5vw, 66px);
     font-weight:800;
-    margin-bottom:25px;
+    line-height:1.08;
+    letter-spacing:-1px;
+    color:var(--text-main);
+    margin-bottom:22px;
 }
 
-.hero h1 span{color:var(--gold);}
+.hero h1 span{
+    color:var(--accent);
+    position:relative;
+}
 
 .hero p{
-    color:var(--muted);
-    font-size:16px;
-    line-height:2;
+    font-size:16.5px;
+    line-height:1.8;
+    color:var(--text-muted);
     margin-bottom:32px;
+    max-width:540px;
 }
 
-.hero-buttons{
+.hero-actions{
     display:flex;
     flex-wrap:wrap;
-    gap:15px;
+    gap:14px;
 }
 
 .btn{
@@ -273,64 +305,112 @@ body.dark-mode .hero-label{
     justify-content:center;
     gap:10px;
     padding:14px 28px;
-    border-radius:6px;
+    border-radius:10px;
     font-weight:600;
     font-size:15px;
-    transition:.3s;
+    transition:all 0.3s ease;
+    cursor:pointer;
+    border:none;
 }
 
 .btn-primary{
-    background:#102b50;
-    color:white;
+    background:var(--accent);
+    color:#FFFFFF;
+    box-shadow:0 8px 25px rgba(232,93,4,0.28);
 }
 
-body.dark-mode .btn-primary{
-    background:var(--gold);
-    color:#0b1320;
-}
-
-.btn:hover{
+.btn-primary:hover{
+    background:var(--accent-hover);
     transform:translateY(-3px);
-    box-shadow:var(--shadow);
 }
 
-.hero-image{
+.btn-outline{
+    background:var(--card-bg);
+    color:var(--text-main);
+    border:1.5px solid var(--border);
+}
+
+.btn-outline:hover{
+    border-color:var(--accent);
+    color:var(--accent);
+    transform:translateY(-3px);
+}
+
+.hero-visual{
     position:relative;
-    height:470px;
-    border-radius:15px;
-    overflow:hidden;
-    background:#1a2b42;
-    box-shadow:var(--shadow);
 }
 
-.hero-image img{
+.hero-img-wrap{
+    height:490px;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:var(--shadow-lg);
+    border:1px solid var(--border);
+    position:relative;
+}
+
+.hero-img-wrap img{
     width:100%;
     height:100%;
     object-fit:cover;
-    object-position:center;
+    transition:transform 0.6s ease;
 }
 
-.hero-image::after{
-    content:"NDK CONSTRUCTION";
+.hero-img-wrap:hover img{
+    transform:scale(1.04);
+}
+
+.hero-float-card{
     position:absolute;
-    bottom:25px;
-    left:25px;
-    color:white;
-    font-weight:800;
-    letter-spacing:3px;
-    text-shadow:0 2px 12px rgba(0,0,0,0.85);
+    bottom:24px;
+    left:-24px;
+    background:var(--card-bg);
+    border:1px solid var(--border);
+    padding:16px 22px;
+    border-radius:14px;
+    box-shadow:var(--shadow-lg);
+    display:flex;
+    align-items:center;
+    gap:14px;
+    animation:floatY 4s ease-in-out infinite;
 }
 
-/* TRUST BAR */
-
-.trust-bar{
-    background:#102b50;
-    padding:25px 0;
-    color:white;
+@keyframes floatY{
+    0%, 100%{transform:translateY(0);}
+    50%{transform:translateY(-8px);}
 }
 
-body.dark-mode .trust-bar{
-    background:#162235;
+.hero-float-icon{
+    width:46px;
+    height:46px;
+    border-radius:12px;
+    background:var(--accent-soft);
+    color:var(--accent);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+}
+
+.hero-float-card h4{
+    font-size:15px;
+    color:var(--text-main);
+}
+
+.hero-float-card span{
+    font-size:12px;
+    color:var(--text-muted);
+}
+
+/* TRUST STRIP */
+.trust-strip{
+    background:#111827;
+    color:#FFFFFF;
+    padding:28px 0;
+}
+
+body.dark-mode .trust-strip{
+    background:#0F172A;
     border-top:1px solid var(--border);
     border-bottom:1px solid var(--border);
 }
@@ -338,152 +418,181 @@ body.dark-mode .trust-bar{
 .trust-grid{
     display:grid;
     grid-template-columns:repeat(4,1fr);
-    text-align:center;
     gap:20px;
+    text-align:center;
 }
 
 .trust-item{
-    border-right:1px solid rgba(255,255,255,.2);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    border-right:1px solid rgba(255,255,255,0.12);
 }
 
-.trust-item:last-child{border:0;}
+.trust-item:last-child{border-right:0;}
 
 .trust-item i{
+    font-size:22px;
     color:var(--gold);
-    font-size:25px;
-    margin-bottom:8px;
 }
 
-.trust-item h3{font-size:14px;}
+.trust-item span{
+    font-weight:600;
+    font-size:14.5px;
+    color:#F3F4F6;
+}
 
 /* ABOUT */
-
 .about-grid{
     display:grid;
     grid-template-columns:1fr 1fr;
+    gap:64px;
     align-items:center;
-    gap:65px;
 }
 
-.about-image{
-    height:440px;
-    background:#1a2b42;
-    border-radius:12px;
+.about-img{
+    height:450px;
+    border-radius:20px;
     overflow:hidden;
-    box-shadow:var(--shadow);
+    box-shadow:var(--shadow-lg);
+    border:1px solid var(--border);
 }
 
-.about-image img{
+.about-img img{
     width:100%;
     height:100%;
     object-fit:cover;
-    object-position:center;
 }
 
 .about-text h2{
-    color:var(--primary);
-    font-size:37px;
-    line-height:1.35;
+    font-size:clamp(28px, 3.5vw, 38px);
+    font-weight:800;
+    color:var(--text-main);
+    line-height:1.2;
     margin-bottom:20px;
 }
 
 .about-text p{
-    color:var(--muted);
-    line-height:2;
-    margin-bottom:18px;
+    color:var(--text-muted);
+    line-height:1.85;
+    margin-bottom:16px;
+    font-size:15.5px;
 }
 
 .owner-card{
     display:flex;
     align-items:center;
-    gap:20px;
-    margin-top:30px;
-    padding:20px;
-    background:var(--light);
-    border-left:4px solid var(--gold);
-    border-radius:8px;
+    gap:18px;
+    margin-top:28px;
+    padding:18px 22px;
+    background:var(--card-bg);
+    border:1px solid var(--border);
+    border-left:4px solid var(--accent);
+    border-radius:14px;
+    box-shadow:var(--shadow-sm);
 }
 
 .owner-card img{
-    width:85px;
-    height:85px;
+    width:78px;
+    height:78px;
     object-fit:cover;
     object-position:top center;
     border-radius:50%;
-    border:3px solid var(--gold);
+    border:3px solid var(--accent);
 }
 
-.owner-card span{
-    color:var(--gold);
-    font-size:12px;
+.owner-card .role{
+    color:var(--accent);
+    font-size:11px;
     font-weight:700;
-    letter-spacing:2px;
+    letter-spacing:1.8px;
+    text-transform:uppercase;
 }
 
 .owner-card h3{
-    color:var(--primary);
-    font-size:21px;
+    color:var(--text-main);
+    font-size:20px;
+    margin:2px 0;
+}
+
+.owner-card p{
+    margin:0;
+    font-size:13px;
 }
 
 /* SERVICES */
-
-.services{
-    background:var(--light);
-}
-
 .service-grid{
     display:grid;
     grid-template-columns:repeat(3,1fr);
-    gap:25px;
+    gap:24px;
 }
 
 .service-card{
     background:var(--card-bg);
-    padding:35px 28px;
-    border-radius:10px;
-    box-shadow:0 5px 25px rgba(0,0,0,.04);
-    transition:.35s;
-    border-bottom:3px solid transparent;
-    border-top:1px solid var(--border);
+    border:1px solid var(--border);
+    padding:34px 28px;
+    border-radius:16px;
+    transition:all 0.35s ease;
+    position:relative;
+    overflow:hidden;
+}
+
+.service-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:3px;
+    background:var(--accent);
+    transform:scaleX(0);
+    transform-origin:left;
+    transition:transform 0.35s ease;
 }
 
 .service-card:hover{
-    transform:translateY(-9px);
-    border-bottom-color:var(--gold);
-    box-shadow:var(--shadow);
+    transform:translateY(-8px);
+    box-shadow:var(--shadow-lg);
+    border-color:transparent;
+}
+
+.service-card:hover::before{
+    transform:scaleX(1);
 }
 
 .service-icon{
-    width:65px;
-    height:65px;
-    background:#fff5df;
-    color:var(--gold);
+    width:58px;
+    height:58px;
+    border-radius:14px;
+    background:var(--accent-soft);
+    color:var(--accent);
     display:flex;
     align-items:center;
     justify-content:center;
-    border-radius:12px;
-    font-size:28px;
-    margin-bottom:22px;
+    font-size:24px;
+    margin-bottom:20px;
+    transition:all 0.3s ease;
 }
 
-body.dark-mode .service-icon{
-    background:rgba(214,166,66,.12);
+.service-card:hover .service-icon{
+    background:var(--accent);
+    color:#FFFFFF;
 }
 
 .service-card h3{
-    color:var(--primary);
     font-size:19px;
-    margin-bottom:12px;
+    color:var(--text-main);
+    margin-bottom:10px;
 }
 
 .service-card p{
-    color:var(--muted);
-    font-size:14px;
-    line-height:1.9;
+    color:var(--text-muted);
+    font-size:14.5px;
+    line-height:1.75;
 }
 
 /* WHY US */
-
 .why-grid{
     display:grid;
     grid-template-columns:repeat(4,1fr);
@@ -491,35 +600,63 @@ body.dark-mode .service-icon{
 }
 
 .why-card{
-    text-align:center;
-    padding:30px 18px;
-    border:1px solid var(--border);
     background:var(--card-bg);
-    border-radius:10px;
+    border:1px solid var(--border);
+    padding:32px 22px;
+    border-radius:16px;
+    text-align:center;
+    transition:all 0.3s ease;
+}
+
+.why-card:hover{
+    transform:translateY(-6px);
+    border-color:var(--accent);
+    box-shadow:var(--shadow-sm);
 }
 
 .why-card i{
-    font-size:35px;
-    color:var(--gold);
-    margin-bottom:18px;
+    font-size:32px;
+    color:var(--accent);
+    margin-bottom:16px;
 }
 
 .why-card h3{
-    color:var(--primary);
     font-size:17px;
-    margin-bottom:10px;
+    color:var(--text-main);
+    margin-bottom:8px;
 }
 
 .why-card p{
-    color:var(--muted);
-    font-size:13px;
-    line-height:1.8;
+    color:var(--text-muted);
+    font-size:13.5px;
+    line-height:1.7;
 }
 
-/* PROJECTS */
+/* PROJECTS WITH FILTER */
+.filter-bar{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:38px;
+}
 
-.projects{
-    background:var(--light);
+.filter-btn{
+    padding:9px 20px;
+    border-radius:999px;
+    border:1px solid var(--border);
+    background:var(--card-bg);
+    color:var(--text-muted);
+    font-size:13.5px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all 0.25s ease;
+}
+
+.filter-btn.active, .filter-btn:hover{
+    background:var(--accent);
+    color:#FFFFFF;
+    border-color:var(--accent);
 }
 
 .project-grid{
@@ -530,104 +667,152 @@ body.dark-mode .service-icon{
 
 .project-card{
     background:var(--card-bg);
-    border-radius:12px;
+    border:1px solid var(--border);
+    border-radius:18px;
     overflow:hidden;
-    box-shadow:var(--shadow);
+    box-shadow:var(--shadow-sm);
+    transition:all 0.35s ease;
 }
 
-.project-card img{
+.project-card.hide{
+    display:none;
+}
+
+.project-card:hover{
+    transform:translateY(-6px);
+    box-shadow:var(--shadow-lg);
+}
+
+.project-img{
+    height:280px;
+    overflow:hidden;
+    position:relative;
+}
+
+.project-img img{
     width:100%;
-    height:270px;
+    height:100%;
     object-fit:cover;
-    object-position:center;
-    background:#1a2b42;
-    transition:.5s;
+    transition:transform 0.55s ease;
 }
 
-.project-card:hover img{transform:scale(1.04);}
+.project-card:hover .project-img img{
+    transform:scale(1.06);
+}
 
-.project-info{padding:22px;}
+.project-badge{
+    position:absolute;
+    top:16px;
+    left:16px;
+    background:rgba(17,24,39,0.78);
+    backdrop-filter:blur(6px);
+    color:#FFFFFF;
+    padding:5px 14px;
+    border-radius:999px;
+    font-size:11.5px;
+    font-weight:600;
+}
+
+.project-info{
+    padding:22px 24px;
+}
 
 .project-info h3{
-    color:var(--primary);
-    margin-bottom:7px;
+    font-size:20px;
+    color:var(--text-main);
+    margin-bottom:6px;
 }
 
 .project-info p{
-    color:var(--muted);
-    font-size:13px;
+    color:var(--text-muted);
+    font-size:14px;
 }
 
 /* PROCESS */
-
 .process-grid{
     display:grid;
     grid-template-columns:repeat(4,1fr);
-    gap:25px;
+    gap:24px;
+}
+
+.process-card{
+    background:var(--card-bg);
+    border:1px solid var(--border);
+    padding:30px 22px;
+    border-radius:16px;
     text-align:center;
+    transition:all 0.3s ease;
 }
 
-.process-card{padding:25px;}
+.process-card:hover{
+    border-color:var(--accent);
+    transform:translateY(-5px);
+}
 
-.process-number{
-    width:65px;
-    height:65px;
+.process-num{
+    width:56px;
+    height:56px;
+    margin:0 auto 18px;
+    border-radius:14px;
+    background:var(--accent-soft);
+    color:var(--accent);
     display:flex;
-    justify-content:center;
     align-items:center;
-    margin:0 auto 20px;
-    background:#102b50;
-    color:white;
-    border-radius:50%;
-    font-size:23px;
-    font-weight:700;
-    border:4px solid #f7e8c6;
-}
-
-body.dark-mode .process-number{
-    background:var(--gold);
-    color:#0b1320;
-    border-color:rgba(214,166,66,.25);
+    justify-content:center;
+    font-family:'Outfit',sans-serif;
+    font-size:22px;
+    font-weight:800;
 }
 
 .process-card h3{
-    color:var(--primary);
-    margin-bottom:10px;
+    font-size:18px;
+    color:var(--text-main);
+    margin-bottom:8px;
 }
 
 .process-card p{
-    color:var(--muted);
-    font-size:13px;
-    line-height:1.8;
+    color:var(--text-muted);
+    font-size:13.5px;
+    line-height:1.7;
 }
 
-/* CTA */
-
-.cta{
-    background:linear-gradient(110deg,#102b50,#1e4775);
+/* CTA BANNER */
+.cta-banner{
+    background:linear-gradient(120deg, #111827 0%, #1F2937 100%);
+    color:#FFFFFF;
+    padding:80px 0;
     text-align:center;
-    color:white;
-    padding:75px 20px;
+    position:relative;
+    overflow:hidden;
 }
 
-.cta h2{
-    font-size:38px;
-    margin-bottom:15px;
+.cta-banner::after{
+    content:"";
+    position:absolute;
+    width:380px;
+    height:380px;
+    border-radius:50%;
+    background:radial-gradient(circle, rgba(232,93,4,0.28), transparent 70%);
+    top:-120px;
+    right:-100px;
+    pointer-events:none;
 }
 
-.cta p{
-    color:#dce5f0;
-    margin-bottom:28px;
+.cta-banner h2{
+    font-size:clamp(28px, 4vw, 42px);
+    font-weight:800;
+    margin-bottom:14px;
+}
+
+.cta-banner p{
+    color:#D1D5DB;
+    max-width:580px;
+    margin:0 auto 28px;
     line-height:1.8;
-}
-
-.cta .btn{
-    background:var(--gold);
-    color:#14243a;
+    font-size:15.5px;
 }
 
 /* CONTACT */
-
 .contact-grid{
     display:grid;
     grid-template-columns:1fr 1fr;
@@ -635,184 +820,202 @@ body.dark-mode .process-number{
     align-items:center;
 }
 
-.contact-info h3{
-    color:var(--primary);
-    font-size:25px;
-    margin-bottom:25px;
-}
-
 .contact-item{
     display:flex;
-    gap:20px;
+    align-items:center;
+    gap:18px;
     padding:20px;
-    background:var(--light);
-    margin-bottom:17px;
-    border-radius:8px;
+    background:var(--card-bg);
+    border:1px solid var(--border);
+    border-radius:14px;
+    margin-bottom:16px;
+    transition:all 0.25s ease;
 }
 
-.contact-item i{
-    font-size:25px;
-    color:var(--gold);
-    width:35px;
-    text-align:center;
+.contact-item:hover{
+    border-color:var(--accent);
+    transform:translateX(4px);
+}
+
+.contact-icon{
+    width:50px;
+    height:50px;
+    border-radius:12px;
+    background:var(--accent-soft);
+    color:var(--accent);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+    flex-shrink:0;
 }
 
 .contact-item h4{
-    color:var(--primary);
-    margin-bottom:5px;
+    font-size:15px;
+    color:var(--text-main);
+    margin-bottom:2px;
 }
 
 .contact-item p{
-    color:var(--muted);
-    font-size:14px;
+    color:var(--text-muted);
+    font-size:14.5px;
 }
 
 .contact-actions{
-    display:flex;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
     gap:12px;
-    flex-wrap:wrap;
-    margin-top:25px;
+    margin-top:24px;
 }
 
-.whatsapp-btn{background:#25D366;color:white;}
-.call-btn{background:#102b50;color:white;}
-.insta-btn{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:white;}
-.yt-btn{background:#FF0000;color:white;}
+.btn-call{background:#111827; color:#FFFFFF;}
+.btn-wa{background:#25D366; color:#FFFFFF;}
+.btn-insta{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); color:#FFFFFF;}
+.btn-yt{background:#FF0000; color:#FFFFFF;}
 
-.contact-image{
-    height:420px;
-    border-radius:12px;
+body.dark-mode .btn-call{background:#F9FAFB; color:#111827;}
+
+.contact-img{
+    height:430px;
+    border-radius:20px;
     overflow:hidden;
-    background:#1a2b42;
-    box-shadow:var(--shadow);
+    box-shadow:var(--shadow-lg);
+    border:1px solid var(--border);
 }
 
-.contact-image img{
+.contact-img img{
     width:100%;
     height:100%;
     object-fit:cover;
-    object-position:center;
 }
 
-/* SOCIAL ICONS */
+/* FOOTER */
+footer{
+    background:#0B0F19;
+    color:#FFFFFF;
+    padding:70px 0 24px;
+    border-top:1px solid #1F2937;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr;
+    gap:48px;
+    margin-bottom:48px;
+}
+
+.footer-logo{
+    font-size:26px;
+    font-weight:800;
+    margin-bottom:14px;
+}
+
+.footer-logo span{color:var(--accent);}
+
+.footer-col p{
+    color:#9CA3AF;
+    font-size:14px;
+    line-height:1.8;
+}
+
+.footer-col h3{
+    font-size:17px;
+    color:#FFFFFF;
+    margin-bottom:18px;
+}
+
+.footer-col ul{list-style:none;}
+.footer-col li{margin-bottom:11px;}
+.footer-col a{
+    color:#9CA3AF;
+    font-size:14px;
+    transition:color 0.25s;
+}
+.footer-col a:hover{color:var(--accent);}
+
 .social-links{
     display:flex;
-    gap:14px;
+    gap:12px;
     margin-top:20px;
 }
 
 .social-links a{
     width:42px;
     height:42px;
-    border-radius:50%;
-    background:rgba(255,255,255,.1);
-    color:white;
+    border-radius:10px;
+    background:#1F2937;
+    color:#FFFFFF;
     display:flex;
     align-items:center;
     justify-content:center;
-    font-size:19px;
-    transition:.3s;
+    font-size:18px;
+    transition:all 0.25s ease;
 }
 
-.social-links a.insta:hover{background:#E1306C;transform:translateY(-3px);}
-.social-links a.yt:hover{background:#FF0000;transform:translateY(-3px);}
-.social-links a.wa:hover{background:#25D366;transform:translateY(-3px);}
-
-/* FOOTER */
-
-footer{
-    background:#0c203a;
-    color:white;
-    padding:65px 0 20px;
-}
-
-.footer-grid{
-    display:grid;
-    grid-template-columns:1.4fr 1fr 1fr;
-    gap:45px;
-    margin-bottom:45px;
-}
-
-.footer-logo{
-    font-size:29px;
-    font-weight:800;
-    color:white;
-}
-
-.footer-logo span{color:var(--gold);}
-
-.footer-col p{
-    color:#b9c7d8;
-    font-size:13px;
-    line-height:2;
-    margin-top:15px;
-}
-
-.footer-col h3{
-    margin-bottom:20px;
-    color:var(--gold);
-}
-
-.footer-col ul{list-style:none;}
-
-.footer-col li{margin-bottom:12px;}
-
-.footer-col a{
-    color:#c7d3e2;
-    font-size:14px;
-}
-
-.footer-col a:hover{color:var(--gold);}
+.social-links a.insta:hover{background:#E1306C; transform:translateY(-3px);}
+.social-links a.yt:hover{background:#FF0000; transform:translateY(-3px);}
+.social-links a.wa:hover{background:#25D366; transform:translateY(-3px);}
 
 .footer-bottom{
-    border-top:1px solid rgba(255,255,255,.12);
+    border-top:1px solid #1F2937;
     padding-top:22px;
     text-align:center;
-    color:#aebed0;
-    font-size:12px;
+    color:#6B7280;
+    font-size:13px;
 }
 
 /* FLOATING BUTTONS */
-
-.floating-whatsapp{
+.floating-wa{
     position:fixed;
     bottom:22px;
-    left:18px;
-    width:54px;
-    height:54px;
+    left:20px;
+    width:56px;
+    height:56px;
     border-radius:50%;
     background:#25D366;
-    color:white;
+    color:#FFFFFF;
     display:flex;
     align-items:center;
     justify-content:center;
     font-size:28px;
     z-index:999;
-    box-shadow:0 5px 20px rgba(0,0,0,.25);
+    box-shadow:0 8px 24px rgba(37,211,102,0.4);
+    animation:pulseWa 2.2s infinite;
+}
+
+@keyframes pulseWa{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,0.5);}
+    70%{box-shadow:0 0 0 14px rgba(37,211,102,0);}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}
 }
 
 .top-btn{
     position:fixed;
     bottom:22px;
-    right:18px;
-    width:44px;
-    height:44px;
-    border:0;
-    background:var(--gold);
-    color:#0b1320;
+    right:20px;
+    width:46px;
+    height:46px;
+    border:none;
+    border-radius:12px;
+    background:var(--accent);
+    color:#FFFFFF;
     font-size:18px;
-    border-radius:7px;
     display:none;
+    align-items:center;
+    justify-content:center;
     cursor:pointer;
     z-index:999;
+    box-shadow:0 8px 20px rgba(232,93,4,0.35);
+    transition:transform 0.25s;
 }
 
-/* ANIMATION */
+.top-btn:hover{transform:translateY(-3px);}
 
+/* REVEAL ANIMATION */
 .reveal{
     opacity:0;
-    transform:translateY(25px);
-    transition:.65s;
+    transform:translateY(26px);
+    transition:opacity 0.65s ease, transform 0.65s ease;
 }
 
 .reveal.active{
@@ -820,194 +1023,78 @@ footer{
     transform:translateY(0);
 }
 
-/* ===================================================
-   TABLET VIEW
-   =================================================== */
-@media(max-width:1000px){
-    .container,.navbar{width:90%;}
-    .hero h1{font-size:46px;}
+/* TABLET */
+@media(max-width:1024px){
     .service-grid{grid-template-columns:repeat(2,1fr);}
-    .why-grid{grid-template-columns:repeat(2,1fr);}
-    .project-grid{grid-template-columns:repeat(2,1fr);}
-    .process-grid{grid-template-columns:repeat(2,1fr);}
+    .why-grid, .process-grid{grid-template-columns:repeat(2,1fr);}
+    .hero-float-card{left:16px;}
 }
 
-/* ===================================================
-   DEDICATED MOBILE VIEW (NO ZOOM-IN, CLEAN APP-LIKE)
-   =================================================== */
+/* MOBILE VIEW */
 @media(max-width:768px){
-    .container, .navbar{
-        width:92%;
-    }
+    .container, .navbar{width:92%;}
+    section{padding:64px 0;}
+    .navbar{height:68px;}
+    .logo{font-size:20px;}
+    .logo small{font-size:8px; letter-spacing:2.4px;}
 
-    section{
-        padding:55px 0;
-    }
-
-    .navbar{
-        height:68px;
-    }
-
-    .logo{
-        font-size:21px;
-    }
-
-    .logo small{
-        font-size:7.5px;
-        letter-spacing:2.5px;
-    }
-
-    .theme-toggle{
-        width:38px;
-        height:38px;
-        font-size:16px;
-    }
-
-    .menu-btn{
-        display:block;
-        font-size:23px;
-    }
+    .menu-btn{display:flex;}
 
     nav{
         position:fixed;
         top:68px;
         right:-100%;
-        width:260px;
+        width:270px;
         height:calc(100vh - 68px);
-        background:var(--bg);
-        box-shadow:-10px 10px 30px rgba(0,0,0,.18);
+        background:var(--card-bg);
+        border-left:1px solid var(--border);
         flex-direction:column;
         align-items:center;
         justify-content:center;
-        gap:26px;
-        transition:.35s ease;
+        gap:24px;
+        transition:right 0.35s ease;
+        box-shadow:-10px 0 30px rgba(0,0,0,0.12);
     }
 
     nav.active{right:0;}
 
-    /* Mobile Hero Layout */
-    .hero{
-        padding:95px 0 45px;
-        min-height:auto;
-    }
-
-    .hero-content{
+    .hero{padding:108px 0 56px;}
+    .hero-grid{
         grid-template-columns:1fr;
-        gap:24px;
+        gap:34px;
         text-align:center;
     }
-
-    .hero-label{
-        font-size:11px;
-        padding:8px 14px;
-        margin-bottom:16px;
-    }
-
-    .hero h1{
-        font-size:34px;
-        line-height:1.18;
-        margin-bottom:14px;
-    }
-
-    .hero p{
-        font-size:13.5px;
-        line-height:1.75;
-        margin-bottom:20px;
-    }
-
-    .hero-buttons{
+    .hero p{margin:0 auto 24px; font-size:14.5px;}
+    .hero-actions{justify-content:center;}
+    .hero-actions .btn{width:100%; max-width:320px;}
+    .hero-img-wrap{height:270px;}
+    .hero-float-card{
+        position:static;
+        margin-top:14px;
         justify-content:center;
-        width:100%;
+        animation:none;
     }
 
-    .hero-buttons .btn{
-        width:100%;
-        max-width:300px;
-        padding:14px 20px;
-        font-size:15px;
-    }
+    .trust-grid{grid-template-columns:repeat(2,1fr); gap:16px;}
+    .trust-item{border-right:0; justify-content:flex-start; padding-left:10px;}
 
-    .hero-image{
-        height:240px;
-        border-radius:12px;
-    }
-
-    .hero-image::after{
-        font-size:12px;
-        bottom:15px;
-        left:15px;
-        letter-spacing:2px;
-    }
-
-    /* Mobile Trust Bar */
-    .trust-bar{padding:18px 0;}
-    .trust-grid{
-        grid-template-columns:repeat(2,1fr);
-        gap:14px;
-    }
-    .trust-item{border:0;}
-    .trust-item i{font-size:20px;margin-bottom:5px;}
-    .trust-item h3{font-size:12.5px;}
-
-    /* Mobile Headings */
-    .section-heading{margin-bottom:32px;}
-    .section-heading h2{font-size:26px;}
-    .section-heading p{font-size:13px;}
-
-    /* Mobile About */
-    .about-grid, .contact-grid{
+    .about-grid, .contact-grid, .project-grid, .footer-grid{
         grid-template-columns:1fr;
         gap:28px;
     }
-    .about-image{height:240px;}
-    .about-text h2{font-size:24px;}
-    .about-text p{font-size:13.5px;line-height:1.8;}
-    .owner-card{padding:15px;gap:14px;}
-    .owner-card img{width:68px;height:68px;}
-    .owner-card h3{font-size:17px;}
 
-    /* Mobile Services & Projects */
-    .service-grid, .project-grid{
-        grid-template-columns:1fr;
-        gap:18px;
-    }
-    .service-card{padding:24px 20px;}
-    .project-card img{height:210px;}
-
-    /* Mobile Why & Process */
-    .why-grid, .process-grid{
-        grid-template-columns:repeat(2,1fr);
-        gap:14px;
-    }
-    .why-card{padding:20px 12px;}
-    .process-card{padding:16px 10px;}
-    .process-number{width:52px;height:52px;font-size:18px;}
-
-    /* Mobile CTA & Contact */
-    .cta{padding:50px 15px;}
-    .cta h2{font-size:24px;}
-    .cta p{font-size:13.5px;}
-    .contact-image{height:230px;}
-    .contact-actions{
-        display:grid;
-        grid-template-columns:repeat(2,1fr);
-        gap:10px;
-    }
-    .contact-actions .btn{
-        padding:12px 10px;
-        font-size:13px;
-        width:100%;
-    }
-
-    /* Mobile Footer */
-    footer{padding:45px 0 85px;}
-    .footer-grid{grid-template-columns:1fr;gap:25px;}
+    .about-img{height:260px;}
+    .service-grid{grid-template-columns:1fr; gap:16px;}
+    .why-grid, .process-grid{grid-template-columns:repeat(2,1fr); gap:14px;}
+    .project-img{height:220px;}
+    .contact-img{height:240px;}
+    footer{padding:52px 0 90px;}
 }
 
-@media(max-width:380px){
-    .hero h1{font-size:30px;}
-    .why-grid, .process-grid{grid-template-columns:1fr;}
-    .contact-actions{grid-template-columns:1fr;}
+@media(max-width:420px){
+    .why-grid, .process-grid, .contact-actions{
+        grid-template-columns:1fr;
+    }
 }
 </style>
 </head>
@@ -1015,616 +1102,495 @@ footer{
 <body>
 
 <!-- HEADER -->
-
 <header>
-<div class="navbar">
+  <div class="navbar">
+    <a href="#home" class="logo">
+      NDK <span>CONSTRUCTION</span>
+      <small>BUILDING YOUR DREAMS</small>
+    </a>
 
-<a href="#home" class="logo">
-NDK <span>CONSTRUCTION</span>
-<small>BUILDING YOUR DREAMS</small>
-</a>
+    <nav id="navMenu">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-cta nav-link">Contact Us</a>
+    </nav>
 
-<nav id="navMenu">
-<a href="#home">Home</a>
-<a href="#about">About Us</a>
-<a href="#services">Services</a>
-<a href="#projects">Projects</a>
-<a href="#contact" class="nav-contact">Contact Us</a>
-</nav>
-
-<div class="header-actions">
-<button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode" title="Dark / Light Mode">
-<i class="fa-solid fa-moon"></i>
-</button>
-
-<div class="menu-btn" id="menuBtn">
-<i class="fa-solid fa-bars"></i>
-</div>
-</div>
-
-</div>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
 </header>
 
-
 <!-- HERO -->
-
 <section class="hero" id="home">
-<div class="container">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <div class="hero-badge">
+        <i class="fa-solid fa-helmet-safety"></i> PROFESSIONAL CONSTRUCTION SERVICES
+      </div>
+      <h1>WE BUILD<br>YOUR <span>DREAMS.</span></h1>
+      <p>
+        Welcome to NDK Construction. Complete construction solutions for residential homes, commercial buildings, civil &amp; road works, interior design, and renovation. Your vision, our commitment.
+      </p>
+      <div class="hero-actions">
+        <a href="tel:+917000906064" class="btn btn-primary">
+          <i class="fa-solid fa-phone"></i> Call Now
+        </a>
+        <a href="https://wa.me/917000906064?text=Hello%20NDK%20Construction%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn btn-outline">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+        </a>
+      </div>
+    </div>
 
-<div class="hero-content">
-
-<div class="reveal">
-
-<div class="hero-label">
-<i class="fa-solid fa-building"></i>
-&nbsp; PROFESSIONAL CONSTRUCTION SERVICES
-</div>
-
-<h1>
-WE BUILD<br>
-YOUR <span>DREAMS.</span>
-</h1>
-
-<p>
-Welcome to NDK Construction. We provide complete construction solutions for residential and commercial buildings, civil works, road construction, interior design, renovation and more.
-<br>Your vision, our commitment.
-</p>
-
-<div class="hero-buttons">
-<a href="tel:+917000906064" class="btn btn-primary">
-<i class="fa-solid fa-phone"></i> Call Now
-</a>
-</div>
-
-</div>
-
-<div class="hero-image reveal">
-<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80" alt="NDK Construction Modern Building">
-</div>
-
-</div>
-</div>
+    <div class="hero-visual reveal">
+      <div class="hero-img-wrap">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80" alt="NDK Construction Modern Building">
+      </div>
+      <div class="hero-float-card">
+        <div class="hero-float-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <div>
+          <h4>Quality &amp; Trust</h4>
+          <span>End-to-End Civil Solutions</span>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
-
-<!-- TRUST BAR -->
-
-<div class="trust-bar">
-<div class="container trust-grid">
-
-<div class="trust-item">
-<i class="fa-solid fa-house"></i>
-<h3>Residential Work</h3>
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="container trust-grid">
+    <div class="trust-item"><i class="fa-solid fa-house"></i><span>Residential Work</span></div>
+    <div class="trust-item"><i class="fa-solid fa-building"></i><span>Commercial Work</span></div>
+    <div class="trust-item"><i class="fa-solid fa-road"></i><span>Civil &amp; Road Work</span></div>
+    <div class="trust-item"><i class="fa-solid fa-compass-drafting"></i><span>Design &amp; Renovation</span></div>
+  </div>
 </div>
-
-<div class="trust-item">
-<i class="fa-solid fa-building"></i>
-<h3>Commercial Work</h3>
-</div>
-
-<div class="trust-item">
-<i class="fa-solid fa-road"></i>
-<h3>Civil & Road Work</h3>
-</div>
-
-<div class="trust-item">
-<i class="fa-solid fa-helmet-safety"></i>
-<h3>Complete Solutions</h3>
-</div>
-
-</div>
-</div>
-
 
 <!-- ABOUT -->
+<section id="about" class="alt-bg">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="section-tag">About Us</span>
+      <h2>About NDK Construction</h2>
+      <p>Building quality spaces with dedication, planning, and commitment.</p>
+    </div>
 
-<section id="about">
-<div class="container">
+    <div class="about-grid">
+      <div class="about-img reveal">
+        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1000&q=80" alt="NDK Construction Site Work">
+      </div>
 
-<div class="section-heading reveal">
-<span>ABOUT US</span>
-<h2>About NDK Construction</h2>
-<p>Building quality spaces with dedication and commitment.</p>
-</div>
+      <div class="about-text reveal">
+        <h2>Creating Strong Foundations For A Better Future</h2>
+        <p>NDK Construction provides a wide range of construction and building solutions. From residential homes to commercial buildings, civil works, road construction and renovation projects, we focus on understanding the requirements of every project.</p>
+        <p>Our aim is to deliver practical construction solutions with strong attention to planning, quality materials, and customer satisfaction.</p>
 
-<div class="about-grid">
-
-<div class="about-image reveal">
-<img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1000&q=80" alt="NDK Construction Site Work">
-</div>
-
-<div class="about-text reveal">
-
-<h2>Creating Strong Foundations For A Better Future</h2>
-
-<p>
-NDK Construction provides a wide range of construction and building solutions. From residential homes to commercial buildings, civil works, road construction and renovation projects, we focus on understanding the requirements of every project.
-</p>
-
-<p>
-Our aim is to deliver practical construction solutions with attention to planning, quality and customer requirements.
-</p>
-
-<div class="owner-card">
-<img src="https://i.postimg.cc/rFJq6QZf/deepak-dhakad.png" alt="Deepak Dhakad">
-<div>
-<span>FOUNDER / OWNER</span>
-<h3>Deepak Dhakad</h3>
-<p>NDK Construction</p>
-</div>
-</div>
-
-</div>
-</div>
-</div>
+        <div class="owner-card">
+          <img src="https://i.postimg.cc/rFJq6QZf/deepak-dhakad.png" alt="Deepak Dhakad">
+          <div>
+            <div class="role">Founder / Owner</div>
+            <h3>Deepak Dhakad</h3>
+            <p>NDK Construction</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
-
 
 <!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="section-tag">What We Do</span>
+      <h2>Our Construction Services</h2>
+      <p>Complete solutions for residential, commercial, and infrastructure projects.</p>
+    </div>
 
-<section class="services" id="services">
-<div class="container">
-
-<div class="section-heading reveal">
-<span>WHAT WE DO</span>
-<h2>Our Construction Services</h2>
-<p>Complete solutions for residential, commercial and infrastructure projects.</p>
-</div>
-
-<div class="service-grid">
-
-<div class="service-card reveal">
-<div class="service-icon"><i class="fa-solid fa-house"></i></div>
-<h3>Residential Construction</h3>
-<p>House construction, villas, residential buildings and complete home development work.</p>
-</div>
-
-<div class="service-card reveal">
-<div class="service-icon"><i class="fa-solid fa-city"></i></div>
-<h3>Commercial Construction</h3>
-<p>Commercial buildings, offices, shops, showrooms and other business properties.</p>
-</div>
-
-<div class="service-card reveal">
-<div class="service-icon"><i class="fa-solid fa-road"></i></div>
-<h3>Road & Civil Work</h3>
-<p>Road construction, civil engineering work and infrastructure development services.</p>
-</div>
-
-<div class="service-card reveal">
-<div class="service-icon"><i class="fa-solid fa-couch"></i></div>
-<h3>Interior Design</h3>
-<p>Modern interior solutions, space planning and attractive interior finishing.</p>
-</div>
-
-<div class="service-card reveal">
-<div class="service-icon"><i class="fa-solid fa-paint-roller"></i></div>
-<h3>Exterior Design</h3>
-<p>Building elevation, exterior finishing and modern architectural appearance.</p>
-</div>
-
-<div class="service-card reveal">
-<div class="service-icon"><i class="fa-solid fa-compass-drafting"></i></div>
-<h3>Building Map & Design</h3>
-<p>Building layout, house maps, architectural planning and design solutions.</p>
-</div>
-
-<div class="service-card reveal">
-<div class="service-icon"><i class="fa-solid fa-hammer"></i></div>
-<h3>Renovation & Repair</h3>
-<p>Home renovation, building repair, remodeling and improvement work.</p>
-</div>
-
-<div class="service-card reveal">
-<div class="service-icon"><i class="fa-solid fa-helmet-safety"></i></div>
-<h3>Complete Civil Solutions</h3>
-<p>Construction-related civil work and project requirements under one roof.</p>
-</div>
-
-<div class="service-card reveal">
-<div class="service-icon"><i class="fa-solid fa-drafting-compass"></i></div>
-<h3>Architectural Design</h3>
-<p>Building design concepts, space utilization and architectural planning.</p>
-</div>
-
-</div>
-</div>
+    <div class="service-grid">
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-house"></i></div>
+        <h3>Residential Construction</h3>
+        <p>House construction, villas, residential buildings and complete home development work.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-city"></i></div>
+        <h3>Commercial Construction</h3>
+        <p>Commercial buildings, offices, shops, showrooms and other business properties.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-road"></i></div>
+        <h3>Road &amp; Civil Work</h3>
+        <p>Road construction, civil engineering work and infrastructure development services.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-couch"></i></div>
+        <h3>Interior Design</h3>
+        <p>Modern interior solutions, space planning and attractive interior finishing.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-paint-roller"></i></div>
+        <h3>Exterior Design</h3>
+        <p>Building elevation, exterior finishing and modern architectural appearance.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+        <h3>Building Map &amp; Design</h3>
+        <p>Building layout, house maps, architectural planning and design solutions.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-hammer"></i></div>
+        <h3>Renovation &amp; Repair</h3>
+        <p>Home renovation, building repair, remodeling and improvement work.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-helmet-safety"></i></div>
+        <h3>Complete Civil Solutions</h3>
+        <p>Construction-related civil work and project requirements under one roof.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-drafting-compass"></i></div>
+        <h3>Architectural Design</h3>
+        <p>Building design concepts, space utilization and architectural planning.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
+<!-- WHY US -->
+<section class="alt-bg">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="section-tag">Our Strength</span>
+      <h2>Why Choose NDK Construction?</h2>
+      <p>Our approach is focused on your requirements and long-term durability.</p>
+    </div>
 
-<!-- WHY CHOOSE US -->
-
-<section>
-<div class="container">
-
-<div class="section-heading reveal">
-<span>OUR STRENGTH</span>
-<h2>Why Choose NDK Construction?</h2>
-<p>Our approach is focused on your requirements and project goals.</p>
-</div>
-
-<div class="why-grid">
-
-<div class="why-card reveal">
-<i class="fa-solid fa-medal"></i>
-<h3>Quality Focus</h3>
-<p>Attention to materials, workmanship and construction details.</p>
-</div>
-
-<div class="why-card reveal">
-<i class="fa-solid fa-users"></i>
-<h3>Customer Focus</h3>
-<p>Understanding customer needs and project expectations.</p>
-</div>
-
-<div class="why-card reveal">
-<i class="fa-solid fa-clipboard-check"></i>
-<h3>Proper Planning</h3>
-<p>Planning and coordination for construction requirements.</p>
-</div>
-
-<div class="why-card reveal">
-<i class="fa-solid fa-handshake"></i>
-<h3>Professional Approach</h3>
-<p>Clear communication throughout the project process.</p>
-</div>
-
-</div>
-</div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <i class="fa-solid fa-medal"></i>
+        <h3>Quality Focus</h3>
+        <p>Attention to materials, workmanship and construction details.</p>
+      </div>
+      <div class="why-card reveal">
+        <i class="fa-solid fa-users"></i>
+        <h3>Customer Focus</h3>
+        <p>Understanding customer needs and project expectations.</p>
+      </div>
+      <div class="why-card reveal">
+        <i class="fa-solid fa-clipboard-check"></i>
+        <h3>Proper Planning</h3>
+        <p>Structured planning and coordination for every project.</p>
+      </div>
+      <div class="why-card reveal">
+        <i class="fa-solid fa-handshake"></i>
+        <h3>Professional Approach</h3>
+        <p>Clear communication throughout the entire project.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="section-tag">Our Work</span>
+      <h2>Featured Projects</h2>
+      <p>Residential homes, commercial buildings, road construction &amp; interior design.</p>
+    </div>
 
-<!-- PROJECT GALLERY -->
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="residential">Residential</button>
+      <button class="filter-btn" data-filter="commercial">Commercial</button>
+      <button class="filter-btn" data-filter="road">Road &amp; Civil</button>
+      <button class="filter-btn" data-filter="interior">Interior</button>
+    </div>
 
-<section class="projects" id="projects">
-<div class="container">
+    <div class="project-grid">
+      <div class="project-card reveal" data-category="residential">
+        <div class="project-img">
+          <span class="project-badge">Residential</span>
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Residential Home">
+        </div>
+        <div class="project-info">
+          <h3>Residential Home</h3>
+          <p>Modern House &amp; Villa Construction</p>
+        </div>
+      </div>
 
-<div class="section-heading reveal">
-<span>OUR WORK</span>
-<h2>Our Projects</h2>
-<p>Residential homes, commercial buildings, road construction & interior design.</p>
-</div>
+      <div class="project-card reveal" data-category="commercial">
+        <div class="project-img">
+          <span class="project-badge">Commercial</span>
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Commercial Building">
+        </div>
+        <div class="project-info">
+          <h3>Commercial Building</h3>
+          <p>Offices, Shops &amp; Business Complexes</p>
+        </div>
+      </div>
 
-<div class="project-grid">
+      <div class="project-card reveal" data-category="road">
+        <div class="project-img">
+          <span class="project-badge">Road &amp; Civil</span>
+          <img src="https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?auto=format&fit=crop&w=900&q=80" alt="Road & Civil Work">
+        </div>
+        <div class="project-info">
+          <h3>Road &amp; Civil Work</h3>
+          <p>Highway, CC Road &amp; Infrastructure Projects</p>
+        </div>
+      </div>
 
-<div class="project-card reveal">
-<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Residential House Construction">
-<div class="project-info">
-<h3>Residential Home</h3>
-<p>Modern House & Villa Construction</p>
-</div>
-</div>
-
-<div class="project-card reveal">
-<img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Commercial Building Construction">
-<div class="project-info">
-<h3>Commercial Building</h3>
-<p>Offices, Shops & Business Complexes</p>
-</div>
-</div>
-
-<div class="project-card reveal">
-<img src="https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?auto=format&fit=crop&w=900&q=80" alt="Road & Civil Construction Work">
-<div class="project-info">
-<h3>Road & Civil Work</h3>
-<p>Highway, CC Road & Infrastructure Projects</p>
-</div>
-</div>
-
-<div class="project-card reveal">
-<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Interior & Exterior Design">
-<div class="project-info">
-<h3>Interior & Exterior</h3>
-<p>Modern Design, Elevation & Renovation</p>
-</div>
-</div>
-
-</div>
-</div>
+      <div class="project-card reveal" data-category="interior">
+        <div class="project-img">
+          <span class="project-badge">Interior &amp; Exterior</span>
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Interior & Exterior Design">
+        </div>
+        <div class="project-info">
+          <h3>Interior &amp; Exterior</h3>
+          <p>Modern Design, Elevation &amp; Renovation</p>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
+<!-- PROCESS -->
+<section class="alt-bg">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="section-tag">How We Work</span>
+      <h2>Our Work Process</h2>
+      <p>A simple, transparent approach from concept to completion.</p>
+    </div>
 
-<!-- WORK PROCESS -->
-
-<section>
-<div class="container">
-
-<div class="section-heading reveal">
-<span>HOW WE WORK</span>
-<h2>Our Work Process</h2>
-<p>A simple approach to understanding and executing your project.</p>
-</div>
-
-<div class="process-grid">
-
-<div class="process-card reveal">
-<div class="process-number">01</div>
-<h3>Consultation</h3>
-<p>Discuss your requirements, ideas and project goals.</p>
-</div>
-
-<div class="process-card reveal">
-<div class="process-number">02</div>
-<h3>Planning</h3>
-<p>Understand project scope, design and work requirements.</p>
-</div>
-
-<div class="process-card reveal">
-<div class="process-number">03</div>
-<h3>Execution</h3>
-<p>Proceed with the construction work according to the agreed plan.</p>
-</div>
-
-<div class="process-card reveal">
-<div class="process-number">04</div>
-<h3>Completion</h3>
-<p>Review the completed work and project requirements.</p>
-</div>
-
-</div>
-</div>
+    <div class="process-grid">
+      <div class="process-card reveal">
+        <div class="process-num">01</div>
+        <h3>Consultation</h3>
+        <p>Discuss your requirements, ideas and project goals.</p>
+      </div>
+      <div class="process-card reveal">
+        <div class="process-num">02</div>
+        <h3>Planning</h3>
+        <p>Understand project scope, design and work requirements.</p>
+      </div>
+      <div class="process-card reveal">
+        <div class="process-num">03</div>
+        <h3>Execution</h3>
+        <p>Proceed with construction according to the agreed plan.</p>
+      </div>
+      <div class="process-card reveal">
+        <div class="process-num">04</div>
+        <h3>Completion</h3>
+        <p>Final review of completed work and handover.</p>
+      </div>
+    </div>
+  </div>
 </section>
-
 
 <!-- CTA -->
-
-<section class="cta">
-<div class="container reveal">
-
-<h2>Planning Your Next Construction Project?</h2>
-
-<p>
-Let's discuss your ideas and turn your vision into reality.<br>
-Contact NDK Construction today.
-</p>
-
-<a href="https://wa.me/917000906064?text=Hello%20NDK%20Construction%2C%20I%20want%20to%20discuss%20a%20construction%20project." class="btn" target="_blank" rel="noopener">
-<i class="fa-brands fa-whatsapp"></i> Discuss Your Project
-</a>
-
-</div>
+<section class="cta-banner">
+  <div class="container reveal">
+    <h2>Planning Your Next Construction Project?</h2>
+    <p>Let's discuss your ideas and turn your vision into reality. Reach out to NDK Construction today.</p>
+    <a href="https://wa.me/917000906064?text=Hello%20NDK%20Construction%2C%20I%20want%20to%20discuss%20a%20construction%20project." class="btn btn-primary" target="_blank" rel="noopener">
+      <i class="fa-brands fa-whatsapp"></i> Discuss Your Project
+    </a>
+  </div>
 </section>
-
 
 <!-- CONTACT -->
-
 <section id="contact">
-<div class="container">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="section-tag">Get In Touch</span>
+      <h2>Contact NDK Construction</h2>
+      <p>Have a project in mind? Call us, WhatsApp, or follow us on social media.</p>
+    </div>
 
-<div class="section-heading reveal">
-<span>GET IN TOUCH</span>
-<h2>Contact NDK Construction</h2>
-<p>Have a project in mind? Contact us or follow us on social media.</p>
-</div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-user"></i></div>
+          <div>
+            <h4>Owner</h4>
+            <p>Deepak Dhakad</p>
+          </div>
+        </div>
 
-<div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <h4>Phone Number</h4>
+            <p><a href="tel:+917000906064">7000906064</a></p>
+          </div>
+        </div>
 
-<div class="contact-info reveal">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <div>
+            <h4>WhatsApp</h4>
+            <p>Quick enquiries &amp; project discussion</p>
+          </div>
+        </div>
 
-<h3>Let's Talk About Your Project</h3>
+        <div class="contact-actions">
+          <a href="tel:+917000906064" class="btn btn-call"><i class="fa-solid fa-phone"></i> Call Now</a>
+          <a href="https://wa.me/917000906064?text=Hello%20NDK%20Construction%2C%20I%20need%20information%20about%20your%20services." class="btn btn-wa" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+          <a href="https://www.instagram.com/ndk_construction/" class="btn btn-insta" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a>
+          <a href="https://youtube.com/@ndkconstruction?si=mdkAMxA_IygHZYyu" class="btn btn-yt" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> YouTube</a>
+        </div>
+      </div>
 
-<div class="contact-item">
-<i class="fa-solid fa-user"></i>
-<div>
-<h4>Owner</h4>
-<p>Deepak Dhakad</p>
-</div>
-</div>
-
-<div class="contact-item">
-<i class="fa-solid fa-phone"></i>
-<div>
-<h4>Phone Number</h4>
-<p>7000906064</p>
-</div>
-</div>
-
-<div class="contact-item">
-<i class="fa-brands fa-whatsapp"></i>
-<div>
-<h4>WhatsApp</h4>
-<p>Contact us for construction enquiries.</p>
-</div>
-</div>
-
-<div class="contact-actions">
-
-<a href="tel:+917000906064" class="btn call-btn">
-<i class="fa-solid fa-phone"></i> Call Now
-</a>
-
-<a href="https://wa.me/917000906064?text=Hello%20NDK%20Construction%2C%20I%20need%20information%20about%20your%20services." class="btn whatsapp-btn" target="_blank" rel="noopener">
-<i class="fa-brands fa-whatsapp"></i> WhatsApp
-</a>
-
-<a href="https://www.instagram.com/ndk_construction/" class="btn insta-btn" target="_blank" rel="noopener">
-<i class="fa-brands fa-instagram"></i> Instagram
-</a>
-
-<a href="https://youtube.com/@ndkconstruction?si=mdkAMxA_IygHZYyu" class="btn yt-btn" target="_blank" rel="noopener">
-<i class="fa-brands fa-youtube"></i> YouTube
-</a>
-
-</div>
-</div>
-
-<div class="contact-image reveal">
-<img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80" alt="NDK Construction Luxury Home">
-</div>
-
-</div>
-</div>
+      <div class="contact-img reveal">
+        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80" alt="NDK Construction Luxury Home">
+      </div>
+    </div>
+  </div>
 </section>
 
-
 <!-- FOOTER -->
-
 <footer>
-<div class="container">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">NDK <span>CONSTRUCTION</span></div>
+        <p>Building your dreams with thoughtful planning, modern construction solutions, and commitment to quality.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/ndk_construction/" class="insta" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://youtube.com/@ndkconstruction?si=mdkAMxA_IygHZYyu" class="yt" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://wa.me/917000906064" class="wa" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
 
-<div class="footer-grid">
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#projects">Featured Projects</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
 
-<div class="footer-col">
+      <div class="footer-col">
+        <h3>Contact Details</h3>
+        <p>
+          Owner: Deepak Dhakad<br>
+          Phone: <a href="tel:+917000906064">7000906064</a><br>
+          Business: NDK Construction
+        </p>
+      </div>
+    </div>
 
-<div class="footer-logo">NDK <span>CONSTRUCTION</span></div>
-
-<p>
-Building your dreams with thoughtful planning, construction solutions and commitment to quality.
-</p>
-
-<div class="social-links">
-<a href="https://www.instagram.com/ndk_construction/" class="insta" target="_blank" rel="noopener" aria-label="Instagram">
-<i class="fa-brands fa-instagram"></i>
-</a>
-<a href="https://youtube.com/@ndkconstruction?si=mdkAMxA_IygHZYyu" class="yt" target="_blank" rel="noopener" aria-label="YouTube">
-<i class="fa-brands fa-youtube"></i>
-</a>
-<a href="https://wa.me/917000906064" class="wa" target="_blank" rel="noopener" aria-label="WhatsApp">
-<i class="fa-brands fa-whatsapp"></i>
-</a>
-</div>
-
-</div>
-
-<div class="footer-col">
-
-<h3>Quick Links</h3>
-
-<ul>
-<li><a href="#home">Home</a></li>
-<li><a href="#about">About Us</a></li>
-<li><a href="#services">Our Services</a></li>
-<li><a href="#projects">Our Projects</a></li>
-<li><a href="#contact">Contact Us</a></li>
-</ul>
-
-</div>
-
-<div class="footer-col">
-
-<h3>Contact Details</h3>
-
-<p>
-Owner: Deepak Dhakad<br>
-Phone: 7000906064<br>
-Business: NDK Construction
-</p>
-
-<p>
-<a href="tel:+917000906064">Call Now</a>
-</p>
-
-</div>
-
-</div>
-
-<div class="footer-bottom">
-© <span id="year"></span> NDK Construction. All Rights Reserved.
-</div>
-
-</div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> NDK Construction. All Rights Reserved.
+    </div>
+  </div>
 </footer>
 
-
 <!-- FLOATING WHATSAPP -->
-
-<a href="https://wa.me/917000906064" class="floating-whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">
-<i class="fa-brands fa-whatsapp"></i>
+<a href="https://wa.me/917000906064" class="floating-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
 </a>
 
 <!-- BACK TO TOP -->
-
 <button class="top-btn" id="topBtn" aria-label="Back to top">
-<i class="fa-solid fa-arrow-up"></i>
+  <i class="fa-solid fa-arrow-up"></i>
 </button>
 
-
 <script>
+// Year
+document.getElementById("year").textContent = new Date().getFullYear();
 
-/* DARK / LIGHT MODE TOGGLE */
+// Dark / Light Mode Toggle
 const themeToggle = document.getElementById("themeToggle");
 const themeIcon = themeToggle.querySelector("i");
 
 if (localStorage.getItem("ndk-theme") === "dark") {
-    document.body.classList.add("dark-mode");
-    themeIcon.classList.replace("fa-moon", "fa-sun");
+  document.body.classList.add("dark-mode");
+  themeIcon.classList.replace("fa-moon", "fa-sun");
 }
 
-themeToggle.addEventListener("click", function() {
-    document.body.classList.toggle("dark-mode");
-    if (document.body.classList.contains("dark-mode")) {
-        themeIcon.classList.replace("fa-moon", "fa-sun");
-        localStorage.setItem("ndk-theme", "dark");
-    } else {
-        themeIcon.classList.replace("fa-sun", "fa-moon");
-        localStorage.setItem("ndk-theme", "light");
+themeToggle.addEventListener("click", () => {
+  document.body.classList.toggle("dark-mode");
+  const isDark = document.body.classList.contains("dark-mode");
+  themeIcon.classList.toggle("fa-moon", !isDark);
+  themeIcon.classList.toggle("fa-sun", isDark);
+  localStorage.setItem("ndk-theme", isDark ? "dark" : "light");
+});
+
+// Mobile Menu
+const menuBtn = document.getElementById("menuBtn");
+const navMenu = document.getElementById("navMenu");
+const menuIcon = menuBtn.querySelector("i");
+
+menuBtn.addEventListener("click", () => {
+  navMenu.classList.toggle("active");
+  menuIcon.classList.toggle("fa-bars");
+  menuIcon.classList.toggle("fa-xmark");
+});
+
+document.querySelectorAll(".nav-link").forEach(link => {
+  link.addEventListener("click", () => {
+    navMenu.classList.remove("active");
+    menuIcon.classList.add("fa-bars");
+    menuIcon.classList.remove("fa-xmark");
+  });
+});
+
+// Scroll Reveal Animation
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("active");
+      revealObserver.unobserve(entry.target);
     }
-});
+  });
+}, { threshold: 0.12 });
 
-/* MOBILE MENU */
+document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
 
-const menuBtn=document.getElementById("menuBtn");
-const navMenu=document.getElementById("navMenu");
+// Project Filter
+const filterBtns = document.querySelectorAll(".filter-btn");
+const projectCards = document.querySelectorAll(".project-card");
 
-menuBtn.addEventListener("click",function(){
-    navMenu.classList.toggle("active");
+filterBtns.forEach(btn => {
+  btn.addEventListener("click", () => {
+    filterBtns.forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    const filter = btn.dataset.filter;
 
-    const icon=menuBtn.querySelector("i");
-
-    icon.classList.toggle("fa-bars");
-    icon.classList.toggle("fa-xmark");
-});
-
-/* CLOSE MENU AFTER CLICK */
-
-document.querySelectorAll("#navMenu a").forEach(function(link){
-    link.addEventListener("click",function(){
-        navMenu.classList.remove("active");
-
-        const icon=menuBtn.querySelector("i");
-        icon.classList.add("fa-bars");
-        icon.classList.remove("fa-xmark");
+    projectCards.forEach(card => {
+      if (filter === "all" || card.dataset.category === filter) {
+        card.classList.remove("hide");
+      } else {
+        card.classList.add("hide");
+      }
     });
+  });
 });
 
-/* BACK TO TOP */
-
-const topBtn=document.getElementById("topBtn");
-
-window.addEventListener("scroll",function(){
-    if(window.scrollY>400){
-        topBtn.style.display="block";
-    }else{
-        topBtn.style.display="none";
-    }
+// Back to Top & Active Nav Link
+const topBtn = document.getElementById("topBtn");
+window.addEventListener("scroll", () => {
+  topBtn.style.display = window.scrollY > 350 ? "flex" : "none";
 });
 
-topBtn.addEventListener("click",function(){
-    window.scrollTo({
-        top:0,
-        behavior:"smooth"
-    });
+topBtn.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
 });
-
-/* SCROLL REVEAL */
-
-const observer=new IntersectionObserver(function(entries){
-    entries.forEach(function(entry){
-        if(entry.isIntersecting){
-            entry.target.classList.add("active");
-            observer.unobserve(entry.target);
-        }
-    });
-},{threshold:0.12});
-
-document.querySelectorAll(".reveal").forEach(function(element){
-    observer.observe(element);
-});
-
-/* CURRENT YEAR */
-
-document.getElementById("year").textContent=new Date().getFullYear();
-
 </script>
 
 </body>
